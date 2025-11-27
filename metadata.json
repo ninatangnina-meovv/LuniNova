@@ -1,0 +1,5 @@
+{
+  "name": "Luminova COBOB Generator",
+  "description": "AI-powered IP generator for the Luminova mascot COBOB. Create variations and backstories using Gemini 2.5 Multimodal capabilities.",
+  "requestFramePermissions": []
+}
